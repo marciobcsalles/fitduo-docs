@@ -21,7 +21,10 @@ Monorepo TypeScript (pnpm + Turborepo):
 
 ## Status
 Em desenvolvimento — fase E1 (fundação: identidade e vínculos).
+Versão web em testes internos: [fitduo.com.br](https://fitduo.com.br).
+
+## Tela
+
+[![FitDuo — versão web](assets/fitduo-web.png)](https://fitduo.com.br)
 
 > _Código-fonte privado. Este repositório é a documentação pública do produto._
-
-<!-- TODO: adicionar prints do painel web e do app mobile -->
