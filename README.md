@@ -23,8 +23,18 @@ Monorepo TypeScript (pnpm + Turborepo):
 Em desenvolvimento — fase E1 (fundação: identidade e vínculos).
 Versão web em testes internos: [fitduo.com.br](https://fitduo.com.br).
 
-## Tela
+## Telas
+
+Landing da versão web ([fitduo.com.br](https://fitduo.com.br)):
 
 [![FitDuo — versão web](assets/fitduo-web.png)](https://fitduo.com.br)
+
+### App do personal
+
+<p>
+  <img src="assets/fitduo-alunos.jpg" width="31%" alt="Alunos — acompanhamento (nomes e fotos de contas de teste borrados)" />
+  <img src="assets/fitduo-biblioteca.jpg" width="31%" alt="Biblioteca de modelos de treino" />
+  <img src="assets/fitduo-treino.jpg" width="31%" alt="Detalhe do treino — séries, reps, descanso e cargas" />
+</p>
 
 > _Código-fonte privado. Este repositório é a documentação pública do produto._
